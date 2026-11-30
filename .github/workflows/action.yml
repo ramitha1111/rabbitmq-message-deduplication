@@ -1,5 +1,8 @@
 name: build
-on: [push, pull_request]
+on:
+  workflow_dispatch:
+  "push":
+  "pull_request":
 env:
   SERVER_FOLDER: rabbitmq-server
   PLUGIN_FOLDER: rabbitmq-server/deps/rabbitmq-message-deduplication
